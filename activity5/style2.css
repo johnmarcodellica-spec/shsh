@@ -1,0 +1,101 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fdf6f0; /* Soft warm background */
+}
+
+/* ===== Header ===== */
+.header {
+    width: 80%;
+    margin: 50px auto 20px auto;
+    padding: 40px;
+    background: linear-gradient(to right, #ff7a00, #ffb347);
+    color: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* ===== Navigation Bar ===== */
+.navbar {
+    width: 80%;
+    margin: 0 auto 30px auto;
+    background-color: #222;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ffb347;
+}
+
+/* ===== Main Content ===== */
+.main {
+    width: 80%;
+    margin: 0 auto 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.main h2 {
+    color: #ff7a00;
+    margin-bottom: 10px;
+}
+
+.main h5 {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.main p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===== Image Placeholder ===== */
+.Contentimg {
+    height: 200px;
+    background: linear-gradient(to right, #ffe0cc, #ffcc99);
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* ===== Footer ===== */
+.footer {
+    width: 80%;
+    margin: 0 auto 50px auto;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}

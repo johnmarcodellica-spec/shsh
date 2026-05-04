@@ -1,0 +1,50 @@
+body {
+background-color:rgb(110, 173, 233);
+}
+ .header {
+    border: 1px solid #000000;
+    width: 80%;
+    height: 200px;
+    background-color: rgb(92, 128, 243);
+    border-radius: 10px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 50px;
+    text-align: center;
+ }
+
+.navbar {
+    border: 1px solid #000000;
+    width: 80%;
+    height: 10%;
+    background-color: aqua;
+    border-radius: 10px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.main {
+    border: 1px solid #000000;
+    width: 80%;
+    height: 10%;
+    background-color: aqua;
+    border-radius: 10px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.footer {
+     border: 1px solid #000000;
+    width: 80%;
+    height: 10%;
+    background-color: aqua;
+    border-radius: 10px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 50px;
+    text-align: center;
+}
